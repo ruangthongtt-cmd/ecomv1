@@ -1,0 +1,2 @@
+# Block public HTTP access to maintenance / deploy scripts on production.
+Require all denied

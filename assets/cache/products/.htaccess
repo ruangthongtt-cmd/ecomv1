@@ -1,0 +1,3 @@
+<FilesMatch "\.src$">
+    Require all denied
+</FilesMatch>

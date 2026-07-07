@@ -1,0 +1,23 @@
+{
+  "host": "ftp.100bahtshopthailand.com",
+  "port": 2002,
+  "username": "your_ftp_user",
+  "password": "your_ftp_password",
+  "protocol": "ftp",
+  "localPath": "C:\\xampp\\htdocs\\rt-ecom",
+  "remotePath": "/public_html",
+  "excludeDirs": [
+    ".git",
+    "deploy",
+    "tools/server-check.php"
+  ],
+  "excludeFiles": [
+    "bulk_debug.log",
+    "config/database.local.php",
+    "config/app.local.php",
+    "deploy/deploy.ftp.json"
+  ],
+  "excludePatterns": [
+    "assets/uploads/*"
+  ]
+}

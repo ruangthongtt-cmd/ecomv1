@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">How To Order Page</title>
+  <desc id="desc">How to order page in 100 Baht Shop website colors.</desc>
+  <rect width="1080" height="1920" fill="#fff"/>
+  <rect width="1080" height="330" fill="#e30613"/>
+  <text x="72" y="125" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#ffd700">SIMPLE SHOPPING</text>
+  <text x="72" y="228" font-family="Arial, sans-serif" font-size="84" font-weight="900" fill="#fff">How To Order</text>
+  <g transform="translate(72 430)">
+    <g>
+      <rect width="936" height="300" rx="44" fill="#f8fafc"/>
+      <circle cx="104" cy="150" r="66" fill="#e30613"/>
+      <text x="104" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="66" font-weight="900" fill="#fff">1</text>
+      <text x="210" y="120" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#111827">Browse Products</text>
+      <text x="210" y="172" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#6b7280">Search, filter, and select products you like.</text>
+      <rect x="690" y="74" width="148" height="152" rx="26" fill="#fff"/>
+      <circle cx="764" cy="150" r="45" fill="#fee2e2"/>
+      <path d="M742 174l52-52" stroke="#e30613" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="742" cy="122" r="25" fill="none" stroke="#e30613" stroke-width="14"/>
+    </g>
+    <g transform="translate(0 365)">
+      <rect width="936" height="300" rx="44" fill="#fef2f2"/>
+      <circle cx="104" cy="150" r="66" fill="#ff9500"/>
+      <text x="104" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="66" font-weight="900" fill="#fff">2</text>
+      <text x="210" y="120" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#111827">Add To Cart</text>
+      <text x="210" y="172" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#6b7280">Add items and check your basket anytime.</text>
+      <rect x="690" y="74" width="148" height="152" rx="26" fill="#fff"/>
+      <path d="M715 120h95l-14 66h-65z" fill="#e30613"/>
+      <circle cx="737" cy="206" r="12" fill="#e30613"/>
+      <circle cx="790" cy="206" r="12" fill="#e30613"/>
+    </g>
+    <g transform="translate(0 730)">
+      <rect width="936" height="300" rx="44" fill="#fff7ed"/>
+      <circle cx="104" cy="150" r="66" fill="#e30613"/>
+      <text x="104" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="66" font-weight="900" fill="#fff">3</text>
+      <text x="210" y="120" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#111827">Checkout &amp; Delivery</text>
+      <text x="210" y="172" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#6b7280">Confirm details and wait for delivery.</text>
+      <rect x="690" y="82" width="148" height="136" rx="20" fill="#fff"/>
+      <path d="M714 127h100v75H714z" fill="#ff9500"/>
+      <path d="M714 127l50-35 50 35z" fill="#e30613"/>
+    </g>
+  </g>
+  <g transform="translate(72 1590)">
+    <rect width="936" height="130" rx="65" fill="#e30613"/>
+    <text x="468" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#fff">Fast, easy, and mobile friendly</text>
+  </g>
+</svg>

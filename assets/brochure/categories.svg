@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Categories Page</title>
+  <desc id="desc">Category page in 100 Baht Shop website colors.</desc>
+  <rect width="1080" height="1920" fill="#f8fafc"/>
+  <rect width="1080" height="310" fill="#e30613"/>
+  <circle cx="920" cy="90" r="190" fill="#ffd700" opacity=".16"/>
+  <text x="72" y="118" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#ffd700">BROWSE CATEGORIES</text>
+  <text x="72" y="222" font-family="Arial, sans-serif" font-size="80" font-weight="900" fill="#fff">Shop Your Way</text>
+  <g transform="translate(72 392)">
+    <g>
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fef2f2"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Home</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Daily essentials</text>
+      <circle cx="348" cy="230" r="46" fill="#e30613"/>
+      <path d="M324 232l24-24 24 24v32h-48z" fill="#fff"/>
+    </g>
+    <g transform="translate(492 0)">
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fff7ed"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Beauty</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Care &amp; grooming</text>
+      <circle cx="348" cy="230" r="46" fill="#ff9500"/>
+      <path d="M327 251c23-53 19-53 42 0z" fill="#fff"/>
+      <circle cx="348" cy="215" r="15" fill="#fff"/>
+    </g>
+    <g transform="translate(0 348)">
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fff7ed"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Snacks</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Treats &amp; drinks</text>
+      <circle cx="348" cy="230" r="46" fill="#ff9500"/>
+      <path d="M315 244c26-38 40-48 68-15-16 28-40 35-68 15z" fill="#fff"/>
+    </g>
+    <g transform="translate(492 348)">
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fef2f2"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Kitchen</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Tools &amp; storage</text>
+      <circle cx="348" cy="230" r="46" fill="#e30613"/>
+      <path d="M333 199h13v64h-13zm25 0h13v64h-13z" fill="#fff"/>
+    </g>
+    <g transform="translate(0 696)">
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fef2f2"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Cleaning</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Fresh &amp; tidy</text>
+      <circle cx="348" cy="230" r="46" fill="#e30613"/>
+      <path d="M325 257h46l-12-56h-22z" fill="#fff"/>
+    </g>
+    <g transform="translate(492 696)">
+      <rect width="444" height="300" rx="38" fill="#fff"/>
+      <rect x="28" y="28" width="388" height="150" rx="30" fill="#fff7ed"/>
+      <text x="52" y="226" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#111827">Lifestyle</text>
+      <text x="52" y="267" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Everyday style</text>
+      <circle cx="348" cy="230" r="46" fill="#ff9500"/>
+      <path d="M348 264c-42-27-55-53-35-72 14-13 29-4 35 8 6-12 22-21 35-8 20 19 7 45-35 72z" fill="#fff"/>
+    </g>
+  </g>
+  <g transform="translate(72 1550)">
+    <rect width="936" height="170" rx="42" fill="#e30613"/>
+    <text x="48" y="70" font-family="Arial, sans-serif" font-size="38" font-weight="900" fill="#fff">Find products faster</text>
+    <text x="48" y="116" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fee2e2">Tap a category and start shopping.</text>
+  </g>
+</svg>

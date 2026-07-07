@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">100 Baht Shop Catalogue Cover</title>
+  <desc id="desc">Mobile e-brochure cover page in the same red, white, orange, and gold tone as the website.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2a2a"/>
+      <stop offset="0.42" stop-color="#e30613"/>
+      <stop offset="1" stop-color="#a50034"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#ff7a00"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#7f1d1d" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="1920" fill="#f8fafc"/>
+  <rect width="1080" height="760" fill="url(#bg)"/>
+  <circle cx="1010" cy="150" r="230" fill="#ffd700" opacity="0.16"/>
+  <circle cx="-60" cy="650" r="260" fill="#ffffff" opacity="0.11"/>
+  <g transform="translate(76 86)">
+    <circle cx="52" cy="52" r="52" fill="#fff"/>
+    <text x="52" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#e30613">100</text>
+    <text x="52" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#e30613">BAHT</text>
+    <text x="126" y="45" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#fff">100 Baht Shop</text>
+    <text x="126" y="78" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffd700">Thailand</text>
+  </g>
+  <text x="76" y="340" font-family="Arial, sans-serif" font-size="86" font-weight="900" fill="#fff">Mobile</text>
+  <text x="76" y="438" font-family="Arial, sans-serif" font-size="104" font-weight="900" fill="#ffd700">Catalogue</text>
+  <text x="76" y="505" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#fff">Everyday essentials, deals, and new arrivals.</text>
+  <g transform="translate(76 580)">
+    <rect width="322" height="82" rx="41" fill="#fff"/>
+    <text x="161" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="900" fill="#e30613">SHOP NOW</text>
+    <circle cx="272" cy="41" r="26" fill="url(#orange)"/>
+    <path d="M266 29l14 12-14 12" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(68 800)">
+    <rect width="944" height="860" rx="44" fill="#fff"/>
+    <text x="58" y="92" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#111827">Featured Picks</text>
+    <text x="58" y="135" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#6b7280">Clean product-first layout, same style as the website.</text>
+    <g transform="translate(58 195)">
+      <rect width="388" height="262" rx="30" fill="#fef2f2"/>
+      <rect x="40" y="48" width="144" height="144" rx="32" fill="#fff"/>
+      <circle cx="112" cy="120" r="54" fill="#e30613" opacity="0.12"/>
+      <path d="M79 154h66v-67h-66z" fill="#e30613"/>
+      <text x="220" y="88" font-family="Arial, sans-serif" font-size="27" font-weight="900" fill="#111827">Home Goods</text>
+      <text x="220" y="126" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Useful daily items</text>
+      <text x="220" y="188" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#e30613">?100</text>
+    </g>
+    <g transform="translate(498 195)">
+      <rect width="388" height="262" rx="30" fill="#fff7ed"/>
+      <rect x="40" y="48" width="144" height="144" rx="32" fill="#fff"/>
+      <circle cx="112" cy="120" r="54" fill="#ff9500" opacity="0.14"/>
+      <path d="M74 147c29-62 47-62 76 0z" fill="#ff9500"/>
+      <circle cx="112" cy="84" r="22" fill="#ff9500"/>
+      <text x="220" y="88" font-family="Arial, sans-serif" font-size="27" font-weight="900" fill="#111827">Beauty</text>
+      <text x="220" y="126" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7280">Simple care picks</text>
+      <text x="220" y="188" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#e30613">?100</text>
+    </g>
+    <g transform="translate(58 500)">
+      <rect width="828" height="220" rx="34" fill="#e30613"/>
+      <text x="42" y="72" font-family="Arial, sans-serif" font-size="38" font-weight="900" fill="#fff">Mix &amp; Match Deals</text>
+      <text x="42" y="122" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fee2e2">Bundle your favorites and save more.</text>
+      <rect x="560" y="54" width="210" height="88" rx="44" fill="#fff"/>
+      <text x="665" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#e30613">View All</text>
+    </g>
+  </g>
+  <text x="540" y="1814" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#6b7280">Swipe to open the brochure</text>
+</svg>

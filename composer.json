@@ -1,0 +1,12 @@
+{
+    "name": "100baht-shop/admin",
+    "description": "E-commerce admin dependencies",
+    "require": {
+        "php": ">=8.0",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

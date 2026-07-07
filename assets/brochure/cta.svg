@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Call To Action Page</title>
+  <desc id="desc">Closing call-to-action page in 100 Baht Shop website colors.</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2a2a"/><stop offset=".5" stop-color="#e30613"/><stop offset="1" stop-color="#a50034"/></linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb000"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#red)"/>
+  <circle cx="920" cy="210" r="260" fill="#ffd700" opacity=".16"/>
+  <circle cx="110" cy="1640" r="310" fill="#fff" opacity=".1"/>
+  <g transform="translate(72 96)">
+    <circle cx="52" cy="52" r="52" fill="#fff"/>
+    <text x="52" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#e30613">100</text>
+    <text x="52" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#e30613">BAHT</text>
+    <text x="126" y="48" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#fff">100 Baht Shop Thailand</text>
+  </g>
+  <text x="72" y="390" font-family="Arial, sans-serif" font-size="88" font-weight="900" fill="#fff">Start Shopping</text>
+  <text x="72" y="482" font-family="Arial, sans-serif" font-size="90" font-weight="900" fill="#ffd700">Today</text>
+  <text x="72" y="548" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#fee2e2">Open the website and browse our latest deals.</text>
+  <g transform="translate(72 700)">
+    <rect width="936" height="560" rx="48" fill="#fff"/>
+    <text x="468" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#111827">Scan to Shop</text>
+    <g transform="translate(320 130)">
+      <rect width="296" height="296" rx="28" fill="#fff" stroke="#e30613" stroke-width="12"/>
+      <g fill="#111827">
+        <rect x="32" y="32" width="58" height="58"/><rect x="206" y="32" width="58" height="58"/><rect x="32" y="206" width="58" height="58"/>
+        <rect x="114" y="38" width="24" height="24"/><rect x="156" y="38" width="28" height="28"/><rect x="110" y="92" width="34" height="34"/>
+        <rect x="166" y="102" width="24" height="24"/><rect x="216" y="110" width="34" height="34"/><rect x="114" y="154" width="36" height="36"/>
+        <rect x="166" y="166" width="62" height="26"/><rect x="238" y="174" width="24" height="70"/><rect x="110" y="224" width="40" height="40"/>
+      </g>
+      <rect x="50" y="50" width="22" height="22" fill="#fff"/><rect x="224" y="50" width="22" height="22" fill="#fff"/><rect x="50" y="224" width="22" height="22" fill="#fff"/>
+    </g>
+    <text x="468" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="800" fill="#6b7280">www.100bahtshopthailand.com</text>
+  </g>
+  <g transform="translate(72 1340)">
+    <rect width="936" height="118" rx="59" fill="#fff"/>
+    <text x="468" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="900" fill="#e30613">SHOP NOW</text>
+    <circle cx="850" cy="59" r="40" fill="url(#orange)"/>
+    <path d="M840 42l22 17-22 17" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(72 1548)">
+    <rect width="276" height="140" rx="32" fill="#fff" opacity=".94"/>
+    <text x="138" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#111827">Fast Delivery</text>
+    <text x="138" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#6b7280">Thailand wide</text>
+    <rect x="330" width="276" height="140" rx="32" fill="#fff" opacity=".94"/>
+    <text x="468" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#111827">Quality Picks</text>
+    <text x="468" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#6b7280">Value items</text>
+    <rect x="660" width="276" height="140" rx="32" fill="#fff" opacity=".94"/>
+    <text x="798" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#111827">Great Deals</text>
+    <text x="798" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#6b7280">Every week</text>
+  </g>
+</svg>

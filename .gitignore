@@ -1,0 +1,33 @@
+# --- Local secrets (never commit) ---
+config/database.local.php
+config/app.local.php
+deploy/deploy.ftp.json
+deploy/database.server.php
+deploy/app.server.php
+
+# --- Logs & debug ---
+*.log
+bulk_debug.log
+
+# --- User uploads & runtime cache (keep folder structure via .gitkeep) ---
+assets/uploads/**
+!assets/uploads/**/
+!assets/uploads/**/.gitkeep
+
+assets/cache/products/*
+!assets/cache/products/.gitkeep
+!assets/cache/products/.htaccess
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Temp / local only ---
+tools/db-check-temp.php
+tools/cart-add.json
+
+# --- Node (Tailwind build) ---
+node_modules/
